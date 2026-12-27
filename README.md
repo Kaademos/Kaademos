@@ -138,34 +138,6 @@ Give engineering teams practical guidance, self-service capabilities and actiona
 
 ---
 
-## `> cat professional-background.md`
-
-### Experience
-
-**Application Security Engineer**  
-*November 2024 – August 2025*
-
-- Drove vulnerability remediation using risk-based prioritisation.
-- Tuned application security tooling to reduce false positives.
-- Partnered with engineering teams to improve secure development practices.
-- Investigated systemic security weaknesses across applications and infrastructure.
-
-**Application Security Engineer**  
-*July 2022 – September 2024*
-
-- Integrated automated security testing into CI/CD pipelines.
-- Embedded Security-as-Code into engineering workflows.
-- Conducted threat modelling and secure architecture reviews.
-- Improved software supply chain security practices.
-
-### Education
-
-**BSc Computer Science with Cyber Security — First Class Honours**  
-
-Capstone: Developed an IDE plugin using machine learning to provide secure Java code suggestions.
-
----
-
 ## `> cat current-interests.txt`
 
 ```text
